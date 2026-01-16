@@ -1,0 +1,8 @@
+No.,Zone Name,Channel Members
+1,HAM Repeaters,VA3ARE|VA3AAR UHF|VA3TEL|VE3IEV
+2,Weather,Weather 1|Weather 2|Weather 3
+3,Simplex,SIMPLEX-VHF-A|SIMPLEX-VHF-B|SIMPLEX-VHF-C|SIMPLEX-VHF-D|SIMPLEX-VHF-E|SIMPLEX-VHF-F|SIMPLEX-UHF-A|SIMPLEX-UHF-B|SIMPLEX-UHF-C
+4,Calling Freqs,VHF-Calling|UHF-Calling|ISS-DOWNLINK
+5,DMR,DMR-XLX197|DMR-Parrot|DMR-Worldwide|DMR-NorthAmerica|DMR-Canada|DMR-Ontario
+6,FireDept,LanarkFD-Dispatc|LanarkFD-Tac1|LanarkFD-Tac2|LanarkFD-Relay|LanarkFD-RptMobi|TatlockFD-Disp
+7,DMR-Repeater,XLX197B-VE3HOZ

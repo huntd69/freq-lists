@@ -1,0 +1,33 @@
+No.,Channel Name,Channel Type,RX Frequency[MHz],TX Frequency[MHz],Power,Band Width,Scan List,TX Admit,Emergency System,Squelch Level,APRS Report Type,Forbid TX,APRS Receive,Forbid Talkaround,Auto Scan,Lone Work,Emergency Indicator,Emergency ACK,Analog APRS PTT Mode,Digital APRS PTT Mode,TX Contact,RX Group List,Color Code,Time Slot,Encryption,Encryption ID,APRS Report Channel,Direct Dual Mode,Private Confirm,Short Data Confirm,DMR ID,CTC/DCS Decode,CTC/DCS Encode,Scramble,RX Squelch Mode,Signaling Type,PTT ID,VOX Function,PTT ID Display
+1,VA3ARE,Analog,147.27000,147.87000,Middle,25KHz,None,Allow TX,None,3,Off,0,0,0,0,0,0,0,0,0,Canada,None,0,Slot 1,0,None,1,0,0,0,VE3EAU,100.0,100.0,None,Carrier/CTC,None,OFF,0,0
+2,VA3AAR UHF,Analog,444.30000,449.30000,High,25KHz,None,Allow TX,None,3,Off,0,0,0,0,0,0,0,0,0,Canada,None,0,Slot 1,0,None,1,0,0,0,VE3EAU,100.0,100.0,None,Carrier/CTC,None,OFF,0,0
+3,VA3TEL,Analog,145.23000,144.63000,High,25KHz,None,Allow TX,None,3,Off,0,0,0,0,0,0,0,0,0,Canada,None,0,Slot 1,0,None,1,0,0,0,VE3EAU,100.0,100.0,None,Carrier/CTC,None,OFF,0,0
+4,Weather 1,Analog,162.40000,400.00000,Low,12.5KHz,None,Allow TX,None,3,Off,1,0,0,0,0,0,0,0,0,Canada,None,0,Slot 1,0,None,1,0,0,0,VE3EAU,None,None,None,Carrier/CTC,None,OFF,0,0
+5,Weather 2,Analog,162.47500,400.00000,Low,12.5KHz,None,Allow TX,None,3,Off,1,0,0,0,0,0,0,0,0,Canada,None,0,Slot 1,0,None,1,0,0,0,VE3EAU,None,None,None,Carrier/CTC,None,OFF,0,0
+6,Weather 3,Analog,162.55000,400.00000,Low,12.5KHz,None,Allow TX,None,3,Off,1,0,0,0,0,0,0,0,0,Canada,None,0,Slot 1,0,None,1,0,0,0,VE3EAU,None,None,None,Carrier/CTC,None,OFF,0,0
+7,VHF-Calling,Analog,146.52000,146.52000,High,25KHz,None,Allow TX,None,3,Off,0,0,0,0,0,0,0,0,0,Canada,None,0,Slot 1,0,None,1,0,0,0,VE3EAU,None,None,None,Carrier/CTC,None,OFF,0,0
+8,UHF-Calling,Analog,446.00000,446.00000,High,25KHz,None,Allow TX,None,3,Off,0,0,0,0,0,0,0,0,0,Canada,None,0,Slot 1,0,None,1,0,0,0,VE3EAU,None,None,None,Carrier/CTC,None,OFF,0,0
+9,ISS-DOWNLINK,Analog,145.80000,400.00000,Low,12.5KHz,None,Allow TX,None,3,Off,1,0,0,0,0,0,0,0,0,Canada,None,0,Slot 1,0,None,1,0,0,0,VE3EAU,None,None,None,Carrier/CTC,None,OFF,0,0
+10,SIMPLEX-VHF-A,Analog,146.40000,146.40000,High,25KHz,None,Allow TX,None,3,Off,0,0,0,0,0,0,0,0,0,Canada,None,0,Slot 1,0,None,1,0,0,0,VE3EAU,None,None,None,Carrier/CTC,None,OFF,0,0
+11,SIMPLEX-VHF-B,Analog,146.41500,146.41500,High,25KHz,None,Allow TX,None,3,Off,0,0,0,0,0,0,0,0,0,Canada,None,0,Slot 1,0,None,1,0,0,0,VE3EAU,None,None,None,Carrier/CTC,None,OFF,0,0
+12,SIMPLEX-VHF-C,Analog,146.43000,146.43000,High,25KHz,None,Allow TX,None,3,Off,0,0,0,0,0,0,0,0,0,Canada,None,0,Slot 1,0,None,1,0,0,0,VE3EAU,None,None,None,Carrier/CTC,None,OFF,0,0
+13,SIMPLEX-VHF-D,Analog,146.44500,146.44500,High,25KHz,None,Allow TX,None,3,Off,0,0,0,0,0,0,0,0,0,Canada,None,0,Slot 1,0,None,1,0,0,0,VE3EAU,None,None,None,Carrier/CTC,None,OFF,0,0
+14,SIMPLEX-VHF-E,Analog,146.46000,146.46000,High,25KHz,None,Allow TX,None,3,Off,0,0,0,0,0,0,0,0,0,Canada,None,0,Slot 1,0,None,1,0,0,0,VE3EAU,None,None,None,Carrier/CTC,None,OFF,0,0
+15,SIMPLEX-VHF-F,Analog,146.47500,146.47500,High,25KHz,None,Allow TX,None,3,Off,0,0,0,0,0,0,0,0,0,Canada,None,0,Slot 1,0,None,1,0,0,0,VE3EAU,None,None,None,Carrier/CTC,None,OFF,0,0
+16,SIMPLEX-UHF-A,Analog,446.00000,446.00000,High,25KHz,None,Allow TX,None,3,Off,0,0,0,0,0,0,0,0,0,Canada,None,0,Slot 1,0,None,1,0,0,0,VE3EAU,None,None,None,Carrier/CTC,None,OFF,0,0
+17,SIMPLEX-UHF-B,Analog,446.02500,446.02500,High,25KHz,None,Allow TX,None,3,Off,0,0,0,0,0,0,0,0,0,Canada,None,0,Slot 1,0,None,1,0,0,0,VE3EAU,None,None,None,Carrier/CTC,None,OFF,0,0
+18,SIMPLEX-UHF-C,Analog,446.05000,446.05000,High,25KHz,None,Allow TX,None,3,Off,0,0,0,0,0,0,0,0,0,Canada,None,0,Slot 1,0,None,1,0,0,0,VE3EAU,None,None,None,Carrier/CTC,None,OFF,0,0
+19,DMR-Parrot,Digital,433.55000,433.55000,Low,12.5KHz,None,Always,None,3,Off,0,0,0,0,0,0,0,0,0,Parrot,None,1,Slot 2,0,None,1,0,1,1,VE3EAU,None,None,None,Carrier/CTC,None,OFF,0,0
+20,DMR-Canada,Digital,433.55000,433.55000,Low,12.5KHz,None,Always,None,3,Off,0,0,0,0,0,0,0,0,0,Canada,Canada,1,Slot 2,0,None,1,0,0,0,VE3EAU,None,None,None,Carrier/CTC,None,OFF,0,0
+21,DMR-NorthAmerica,Digital,433.55000,433.55000,Low,12.5KHz,None,Always,None,3,Off,0,0,0,0,0,0,0,0,0,North America,NorthAmeric,1,Slot 2,0,None,1,0,0,0,VE3EAU,None,None,None,Carrier/CTC,None,OFF,0,0
+22,DMR-Ontario,Digital,433.55000,433.55000,Low,12.5KHz,None,Always,None,3,Off,0,0,0,0,0,0,0,0,0,Ontario,Ontario,1,Slot 2,0,None,1,0,0,0,VE3EAU,None,None,None,Carrier/CTC,None,OFF,0,0
+23,DMR-Worldwide,Digital,433.55000,433.55000,Low,12.5KHz,None,Always,None,3,Off,0,0,0,0,0,0,0,0,0,Worldwide,Worldwide,1,Slot 2,0,None,1,0,0,0,VE3EAU,None,None,None,Carrier/CTC,None,OFF,0,0
+24,DMR-XLX197,Digital,433.55000,433.55000,Low,12.5KHz,None,Always,None,3,Off,0,0,0,0,0,0,0,0,0,XLX197B,XLX197B,1,Slot 1,0,None,1,0,0,0,VE3EAU,None,None,None,Carrier/CTC,None,OFF,0,0
+25,LanarkFD-Dispatc,Analog,153.81500,400.00000,Low,25KHz,None,Allow TX,None,3,Off,1,0,0,0,0,0,0,0,0,Canada,None,0,Slot 1,0,None,1,0,0,0,VE3EAU,None,None,None,Carrier/CTC,None,OFF,0,0
+26,LanarkFD-Tac1,Analog,150.53000,400.00000,Low,25KHz,None,Allow TX,None,3,Off,1,0,0,0,0,0,0,0,0,Canada,None,0,Slot 1,0,None,1,0,0,0,VE3EAU,None,None,None,Carrier/CTC,None,OFF,0,0
+27,LanarkFD-Tac2,Analog,162.66000,400.00000,Low,25KHz,None,Allow TX,None,3,Off,1,0,0,0,0,0,0,0,0,Canada,None,0,Slot 1,0,None,1,0,0,0,VE3EAU,None,None,None,Carrier/CTC,None,OFF,0,0
+28,LanarkFD-Relay,Analog,419.03750,400.00000,Low,12.5KHz,None,Allow TX,None,3,Off,1,0,0,0,0,0,0,0,0,Canada,None,0,Slot 1,0,None,1,0,0,0,VE3EAU,None,None,None,Carrier/CTC,None,OFF,0,0
+29,LanarkFD-RptMobi,Analog,414.63750,400.00000,Low,25KHz,None,Allow TX,None,3,Off,1,0,0,0,0,0,0,0,0,Canada,None,0,Slot 1,0,None,1,0,0,0,VE3EAU,None,None,None,Carrier/CTC,None,OFF,0,0
+30,TatlockFD-Disp,Analog,153.81500,400.00000,Low,25KHz,None,Allow TX,None,3,Off,1,0,0,0,0,0,0,0,0,Canada,None,0,Slot 1,0,None,1,0,0,0,VE3EAU,None,None,None,Carrier/CTC,None,OFF,0,0
+31,XLX197B-VE3HOZ,Digital,442.30000,447.30000,Middle,12.5KHz,None,Always,None,3,Off,0,0,0,0,0,0,0,0,0,XLX197B,XLX197B,1,Slot 2,0,None,1,0,0,0,VE3EAU,None,None,None,Carrier/CTC,None,OFF,0,0
+32,VE3IEV,Analog,444.45000,444.95000,Middle,12.5KHz,None,Allow TX,None,3,Off,0,0,0,0,0,0,0,0,0,Canada,None,0,Slot 1,0,None,1,0,0,0,VE3EAU,100.0,100.0,None,Carrier/CTC,None,OFF,0,0

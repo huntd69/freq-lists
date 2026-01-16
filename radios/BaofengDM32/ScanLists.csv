@@ -1,0 +1,2 @@
+No.,Scan Name,CTC Scan Mode,Scan Tx Mode,Hang Time,Priority Channel 1,Priority Channel 2,Designed Channel,Priority Sweep Time,Talkback,Channel Members
+1,ScanList 1,Detection CTC,Current Channel,3.0,None,None,VA3ARE,500,0,VA3ARE|

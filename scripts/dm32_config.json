@@ -1,0 +1,47 @@
+{
+  "dmr_id": "VE3EAU",
+  "input_files": [
+    {
+      "file": "repeaters/Kingston_KARC.yaml",
+      "tx_power": "High",
+      "zone_name": "Kingston",
+      "a_contact": "VE3KBR-VHF-FM",
+      "b_contact": ""
+    },
+    {
+      "file": "repeaters/Lanark_AARC.yaml",
+      "tx_power": "High",
+      "zone_name": "Lanark",
+      "a_contact": "VA3UHR-VHF-FM",
+      "b_contact": "VA3AAR-UHF-FM"
+    },
+    {
+      "file": "repeaters/Leeds_and_Grenville_BARC.yaml",
+      "tx_power": "High",
+      "zone_name": "Leeds-and-Grenville",
+      "a_contact": "VA3LGA-VHF-FM",
+      "b_contact": ""
+    },
+    {
+      "file": "repeaters/Lanark_LNLARES_RLARC.yaml",
+      "tx_power": "High",
+      "zone_name": "LNLARES",
+      "a_contact": "VE3KJG-VHF-FM",
+      "b_contact": "VE3REX-UHF-FM"
+    }
+  ],
+  "contacts": [
+    {
+      "id": 1,
+      "name": "Canada",
+      "call_type": "Group Call",
+      "talk_group": "91"
+    }
+  ],
+  "group_lists": [
+    {
+      "name": "Canada",
+      "contacts": ["Canada"]
+    }
+  ]
+}
